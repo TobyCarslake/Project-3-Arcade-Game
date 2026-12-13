@@ -2,7 +2,7 @@
 
 ## Instructions - how to run the game
 
-Open index.html. The game will load.
+Click https://tobycarslake.github.io/Project-3-Arcade-Game/.
 
 ## Introduction
 
